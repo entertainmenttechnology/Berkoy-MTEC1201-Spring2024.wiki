@@ -1,1 +1,14 @@
-Welcome to the Berkoy-MTEC1201-Spring2024 wiki!
+**Welcome to our Wiki for MTEC 1201 Computer Programming for Interactive Media I!**  
+  
+Here is where you can find our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Syllabus).   
+
+Here are some [resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Resources).       
+  
+The browser version of [our Slack channel is here](https://mtec-1201-sp24.slack.com) (though installing the app is recommended).     
+  
+For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).    
+  
+_Find details on Slack for accessing our Zoom meetings._     
+  
+## Assignments:    
+[Session 1 (1.31)]() 

@@ -11,6 +11,15 @@ Read ["What is Code?" by Paul Ford](https://www.bloomberg.com/graphics/2015-paul
 
 Take notes on definitions, your impressions, the user experience of reading an interactive article, and anything else that sticks out to you. Come prepared to chat about it in our next class.   
 
+## What we Looked At  
+[How to Draw with Code](https://www.youtube.com/watch?v=_8DMEHxOLQE), from the now defunct [Creator's Project](https://www.vice.com/en/topic/the-creators-project) mini-doc series, featuring [Casey Reas](https://reas.com/) and [Processing](https://processing.org/).       
+  
+[Welcome to p5.js Interactive Video](https://hello.p5js.org/).  
+  
+[p5.js homepage](https://p5js.org/).  
+  
+[OpenProcessing coding inspiration](https://openprocessing.org/discover/#/trending).
+  
 
 
 

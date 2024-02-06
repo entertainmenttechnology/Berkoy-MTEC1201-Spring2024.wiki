@@ -159,7 +159,7 @@ TECHNIQUE
 * Event functions 
 * Flow charting and designing for interactivity 
   
-(NO CLASS W 5/28-- it's a Monday schedule!)
+(NO CLASS W 2/28-- it's a Monday schedule!)
  
 **SESSION 5: W 3/6**   
 TOPIC   

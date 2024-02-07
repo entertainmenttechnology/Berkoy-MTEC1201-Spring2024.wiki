@@ -52,7 +52,11 @@ If you prefer video tutorials, check out The Coding Train:
 
 Play around with [Adobe Color](https://color.adobe.com/) for selecting R,G,B colors and palettes for your sketches.    
 
-Want to get deeper into color theory? Check out this short article [Understanding Color: a Visual Guide](https://creativecloud.adobe.com/cc/discover/article/understanding-color-a-visual-guide).
+Want to get deeper into color theory? Check out this short article [Understanding Color: a Visual Guide](https://creativecloud.adobe.com/cc/discover/article/understanding-color-a-visual-guide). 
+  
+## **Creative Coding Spotlight...**     
+_Each week I will post the artists and projects we looked at in class, in case you would like to come back to it._   
+[Lauren](https://lauren-mccarthy.com/LAUREN), [Someone](https://lauren-mccarthy.com/SOMEONE), and [Tools for Improved Social Interacting](https://lauren-mccarthy.com/Tools-for-Improved-Social-Interacting) by [Lauren Lee McCarthy](https://lauren-mccarthy.com/Info) (creator of p5.js)
   
   
   

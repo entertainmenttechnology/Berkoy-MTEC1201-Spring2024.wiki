@@ -17,7 +17,7 @@ Color, fill, stroke:
 * [Color tutorial](https://p5js.org/learn/color.html)
 * [background()](https://p5js.org/reference/#/p5/background) 
 * [fill()](https://p5js.org/reference/#/p5/fill) and [noFill()](https://p5js.org/reference/#/p5/noFill)] 
-* [stroke](https://p5js.org/reference/#/p5/stroke) and [noStroke()](https://p5js.org/reference/#/p5/noStroke) 
+* [stroke()](https://p5js.org/reference/#/p5/stroke) and [noStroke()](https://p5js.org/reference/#/p5/noStroke) 
 
 Shape:  
 * All under "2D primitives" and all under "attributes" in [p5.js reference](https://p5js.org/reference/).

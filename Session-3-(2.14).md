@@ -32,11 +32,13 @@ _(Important note: This book book uses "var" for declaring variables, which is la
 ### **Short Study #2: Responsive Drawing**  
 Create a responsive drawing using p5.js involving user input, inspired by the theme you have chosen for this series of sketches. You may use the previous assignment as a starting point, or begin a completely new sketch.
 
-The drawing must react to the mouse and keyboard in some way and must include the following:
+The drawing must react to the mouse ~and keyboard~ in some way and must include the following:
 * use of at least two declared variables (named by you)    
 * at least one of the following system variables: mouseX, mouseY, pmouseX, pmouseY   
-* both of these event functions: keyPressed() AND mousePressed()
+* use of arithmetic operators, including at least one value incrementing (increasing) or decrementing (decreasing) over time    
 * A developed concept and techniques moving beyond the in-class demos  
+ 
+OPTIONALLY include the event functions: keyPressed() and mousePressed(). (These event functions are no longer required for this assignment, and we will introduce how to work with them in our next session.)
 
 Include as a comment at the top of your sketch: your name, title, any instructions for the user, and a brief description of the theme you are exploring in your sketch
 

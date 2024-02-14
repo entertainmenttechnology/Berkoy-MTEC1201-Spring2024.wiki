@@ -14,4 +14,5 @@ _Find details on Slack for accessing our Zoom meetings._
   
 ## Assignments:    
 [Session 1 (1.31)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-1-(1.31))     
-[Session 2 (2.7)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-2-(2.7))
+[Session 2 (2.7)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-2-(2.7))   
+[Session 3 (2.14)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-3-(2.14))

@@ -2,7 +2,9 @@
   
 Here is where you can find our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Syllabus).   
 
-Here are some [resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Resources).       
+Here are some [resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Resources).         
+  
+Get extra credit with [event reviews](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Extra-Credit-Event-Reviews).  
   
 The browser version of [our Slack channel is here](https://mtec-1201-sp24.slack.com) (though installing the app is recommended).     
   

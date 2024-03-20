@@ -18,5 +18,6 @@ _Find details on Slack for accessing our Zoom meetings._
 [Session 3 (2.14)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-3-(2.14))     
 [Session 4 (2.21)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-4-(2.21))   
 [Session 5 (3.6)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-5-(3.6))      
-[Session 6 (3.13)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-6-(3.13))  
+[Session 6 (3.13)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-6-(3.13))    
+[Session 7 (3.20)](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Session-7-(3.20))  
 [Midterm Project](https://github.com/entertainmenttechnology/Berkoy-MTEC1201-Spring2024/wiki/Midterm-Project)
